@@ -1,0 +1,19 @@
+[project]
+name = "comfyui-routervlm"
+description = "Single-pack ComfyUI LLM/VLM prompt node with AnonRouter, OpenRouter & Custom OpenAI-compatible support, per-model upstream provider routing, 2-stage Vision->Writer mode, caching, and live Balance/Spend tracking."
+version = "1.0.0"
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "IxMxAMAR" }]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/IxMxAMAR/ComfyUI-RouterVLM"
+Issues = "https://github.com/IxMxAMAR/ComfyUI-RouterVLM/issues"
+
+[tool.comfy]
+PublisherId = "ixmxamar"
+DisplayName = "ComfyUI-RouterVLM"
+Icon = ""
+requires-comfyui = ">=0.30.0"
